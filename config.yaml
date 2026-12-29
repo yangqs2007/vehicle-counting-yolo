@@ -1,0 +1,27 @@
+video:
+  source: "data/videos/traffic.mp4"
+  output_video: "data/outputs/result.mp4"
+  output_csv: "data/outputs/count_records.csv"
+
+model:
+  weights: "yolo11n.pt"
+  confidence: 0.35
+  iou: 0.5
+  device: "cpu"
+
+vehicle_classes:
+  2: "car"
+  3: "motorcycle"
+  5: "bus"
+  7: "truck"
+
+counter:
+  line_start: [200, 500]
+  line_end: [560, 500]
+  line_tolerance: 8
+
+display:
+  show_window: true
+  save_video: true
+  save_snapshot: true
+  snapshot_interval: 100
